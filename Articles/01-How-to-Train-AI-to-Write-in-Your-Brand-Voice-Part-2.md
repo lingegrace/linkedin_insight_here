@@ -50,6 +50,7 @@ You need to Let LLM Extract the Language From Your Business Context, With Specif
 
 Here's a prompt you can use to extract your Business voice from the input you've given to AI.
 
+```text
 Based on the Business Reality and Supporting Evidence provided, extract the following language patterns and communication characteristics for this business:
 
 1. Audience Language: The vocabulary, phrases, questions and expressions used by the target audience to describe their needs, problems and expectations.
@@ -63,6 +64,7 @@ Based on the Business Reality and Supporting Evidence provided, extract the foll
 5. Task, Purpose & Context: Identify how the above language patterns should be adapted to different business tasks, target audiences, communication objectives and channels.
 
 For each dimension, provide specific language examples and practical writing guidelines. Base your findings on the supplied materials rather than inventing language patterns or making generic assumptions.
+```
 
 Then comes the trial and testing.
 Ask the LLM to write several pieces of content using the extracted language patterns. Compare the outputs with your existing materials and with examples of writing that you actually like.
