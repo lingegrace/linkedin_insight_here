@@ -49,6 +49,14 @@ The models are now built for this kind of work. Anthropic presents its newest mo
 
 AI is spreading out of the app and into the places we already are. Meta announced at Connect that Muse will come to its glasses, to the Mac, and even get its own email address (TechCrunch). Apple's Gemini-based Siri now understands personal context from photos, mail and messages.
 
+For many people, AI now arrives without being chosen. In the Reuters Institute's six-country survey, 57% had seen AI-generated answers in search results in the past week. The authors conclude that "AI systems are becoming information intermediaries" (Reuters Institute). I find this the most important shift. Using AI used to be a deliberate act, and it is turning into infrastructure people pass through without noticing.
+
+## What happens to software when agents do the work?
+
+Software is the first industry being rebuilt around agents, starting with the people who write it. Satya Nadella said that agents now open "more than 1/3 of all PRs" on GitHub, the proposed code changes developers submit for review (Microsoft earnings call via The Motley Fool).
+
+More code does not automatically mean more finished work. A Harvard study of 718 firms found that teams using coding agents produced more code and more pull requests. The number of tasks actually completed did not change significantly, and the time to review and merge code went up (Let's Data Science). The bottleneck has moved from writing to judging. Replit's CEO Amjad Masad said it plainly: "You need human judgment; you need taste" (TechCrunch).
+
 The business of software is changing with it. For twenty years, companies paid for software per person, per seat. Nadella says Microsoft is "expanding from per seat subscriptions to include consumption", charging for how much the AI does (The Motley Fool). Start-ups such as Ema put agents on top of existing HR and finance tools and charge per completed task. Ema's CEO says the old apps "are mostly becoming like a database" underneath (TechCrunch).
 
 When software is paid for by the task, the user starts to look less like a person with a licence and more like a manager of digital workers.
